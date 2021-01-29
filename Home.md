@@ -1,7 +1,7 @@
 # Career Guidance In Kerala
-[https://www.study4career.com/](https://www.study4career.com/)
+
 **Career Guidance in Kerala**
-Being ranked as the highest literacy state in India, Kerala is best known for its well-planned education system that has been recognized from the very bottom level. From primary classes to higher education plans, we can find systematic and transparent educational assessments in Kerala for forming stable and steady career paths for every student. The vast network of the Kerala education system offers a wide variety of courses, so the students are getting plenty of resources to achieve the greatest heights in their career life. However, we might get confused about how to choose a better and feasible way to find our future journey, and in this case, we can approach perfect career guidance courses to travel on the right path. Let's discuss how career guidance can make changes in our professional life. 
+Being ranked as the highest literacy state in India, Kerala is best known for its well-planned education system that has been recognized from the very bottom level. From primary classes to higher education plans, we can find systematic and transparent educational assessments in Kerala for forming stable and steady career paths for every student. The vast network of the Kerala education system offers a wide variety of courses, so the students are getting plenty of resources to achieve the greatest heights in their career life. However, we might get confused about how to choose a better and feasible way to find our future journey, and in this case, we can approach perfect [career guidance](https://www.study4career.com/) courses to travel on the right path. Let's discuss how career guidance can make changes in our professional life. 
  Why Career Guidance? 
 •	It helps to identify our strengths and weaknesses.
 •	It can help the students to choose the best courses in Kerala after 12th standard
